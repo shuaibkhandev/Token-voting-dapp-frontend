@@ -85,14 +85,12 @@
     "nodemon": "^1.19.1",
     "sequelize-cli": "^5.5.0"
   },
-  "scripts": {
-    "start": "concurrently \"npm run server\" \"react-scripts --openssl-legacy-provider start\" --kill-others --kill-others-on-fail",
-    "server": "node server/app.js",
-    "test": "react-scripts test",
-    "start-server": "nodemon server/app.js --watch server/*",
-    "build": "node server/app.js | react-scripts --openssl-legacy-provider build",
-    "eject": "react-scripts eject"
-  },
+"scripts": {
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "test": "react-scripts test",
+  "eject": "react-scripts eject"
+},
   "eslintConfig": {
     "extends": [
       "react-app",
